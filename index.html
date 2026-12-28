@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SR Caargo Logistics | We Care For Your Cargo — Since 1998</title>
+  <meta name="description"
+    content="SR Caargo Logistics, a group of Marinair Cargo Services established in 1998, provides professional cargo, freight forwarding, and international logistics coordination." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" type="image/png" href="images/sr-caargo.png" />
+  <link rel="stylesheet" href="css/style.css?v=12" />
+</head>
+
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-bar-item">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          501, M.K.N. Road, Alandur, Chennai – 600016, India
+        </span>
+        <span class="top-bar-item">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <a href="tel:+919840278462">+91 98402 78462</a>
+        </span>
+      </div>
+      <div class="top-bar-right" style="display:flex;align-items:center;gap:12px;">
+        <div style="display:inline-flex;align-items:center;gap:6px;">
+          <img src="images/cerfifications/iata.png" alt="IATA"
+            style="height:24px;width:auto;background:#fff;padding:2px 5px;border-radius:4px;display:block;" />
+          <img src="images/cerfifications/acaa.png" alt="ACAAI"
+            style="height:24px;width:auto;background:#fff;padding:2px 5px;border-radius:4px;display:block;" />
+          <img src="images/cerfifications/fiata.png" alt="FIATA"
+            style="height:24px;width:auto;background:#fff;padding:2px 5px;border-radius:4px;display:block;" />
+        </div>
+        <div id="custom-lang-dropdown" class="lang-dropdown">
+          <button type="button" id="lang-trigger" class="lang-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <span id="lang-current-flag" style="display:inline-flex;align-items:center;"></span>
+            <span id="lang-current-label">English</span>
+            <span style="font-size:0.7rem;">▾</span>
+          </button>
+          <div class="lang-menu" role="listbox">
+            <button type="button" class="lang-option" data-lang="en"><svg width="18" height="12" viewBox="0 0 60 30">
+                <path d="M0,0 v30 h60 v-30 z" fill="#012169" />
+                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6" />
+                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="2" />
+                <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10" />
+                <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6" />
+              </svg> English</button>
+            <button type="button" class="lang-option" data-lang="ta"><svg width="18" height="12" viewBox="0 0 30 20">
+                <rect width="30" height="6.6" fill="#FF9933" />
+                <rect y="6.6" width="30" height="6.8" fill="#FFFFFF" />
+                <rect y="13.4" width="30" height="6.6" fill="#138808" />
+                <circle cx="15" cy="10" r="2.2" fill="none" stroke="#000080" stroke-width="0.8" />
+              </svg> தமிழ்</button>
+            <button type="button" class="lang-option" data-lang="kn"><svg width="18" height="12" viewBox="0 0 30 20">
+                <rect width="30" height="10" fill="#FFCC00" />
+                <rect y="10" width="30" height="10" fill="#D52B1E" />
+              </svg> ಕನ್ನಡ</button>
+            <button type="button" class="lang-option" data-lang="fr"><svg width="18" height="12" viewBox="0 0 30 20">
+                <rect width="10" height="20" fill="#002395" />
+                <rect x="10" width="10" height="20" fill="#FFFFFF" />
+                <rect x="20" width="10" height="20" fill="#ED2939" />
+              </svg> Français</button>
+            <button type="button" class="lang-option" data-lang="de"><svg width="18" height="12" viewBox="0 0 30 20">
+                <rect width="30" height="6.6" fill="#000000" />
+                <rect y="6.6" width="30" height="6.8" fill="#DD0000" />
+                <rect y="13.4" width="30" height="6.6" fill="#FFCE00" />
+              </svg> Deutsch</button>
+            <button type="button" class="lang-option" data-lang="es"><svg width="18" height="12" viewBox="0 0 30 20">
+                <rect width="30" height="5" fill="#AA151B" />
+                <rect y="5" width="30" height="10" fill="#F1BF00" />
+                <rect y="15" width="30" height="5" fill="#AA151B" />
+              </svg> Español</button>
+            <button type="button" class="lang-option" data-lang="ar"><svg width="18" height="12" viewBox="0 0 30 20">
+                <rect width="30" height="20" fill="#006C35" />
+                <line x1="7" y1="10" x2="23" y2="10" stroke="#fff" stroke-width="1.5" />
+              </svg> العربية</button>
+            <button type="button" class="lang-option" data-lang="ru"><svg width="18" height="12" viewBox="0 0 30 20">
+                <rect width="30" height="6.6" fill="#FFFFFF" />
+                <rect y="6.6" width="30" height="6.8" fill="#0039A6" />
+                <rect y="13.4" width="30" height="6.6" fill="#D52B1E" />
+              </svg> Русский</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="SR Caargo Logistics Home">
+        <img src="images/SR-LOGO.png" alt="SR Caargo Logistics Logo" class="brand-logo-img" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <div class="nav-dropdown">
+          <a href="#" class="nav-link">Our Services ▾</a>
+          <div class="dropdown-menu">
+            <a href="air-cargo.html" class="dropdown-item">Air Freight</a>
+            <a href="sea-freight.html" class="dropdown-item">Sea Freight</a>
+            <a href="road-freight.html" class="dropdown-item">Road Freight</a>
+            <a href="live-animal-pet-cargo.html" class="dropdown-item">Live Animal &amp; Pet Cargo</a>
+            <a href="flower-mango-export.html" class="dropdown-item">Flower &amp; Mango Export</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <a href="#" class="nav-link">Global Network <span class="dropdown-arrow">&#9662;</span></a>
+          <div class="dropdown-menu">
+            <a href="greece.html" class="dropdown-item">Greece</a>
+            <a href="netherlands.html" class="dropdown-item">Netherlands</a>
+            <a href="india.html" class="dropdown-item">India</a>
+            <a href="hong-kong.html" class="dropdown-item">Hong Kong</a>
+            <a href="china.html" class="dropdown-item">China</a>
+          </div>
+        </div>
+        <a href="team.html" class="nav-link">Our Team</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="header-cta" style="gap:10px;">
+        <a href="https://marinair.gr/" target="_blank" rel="noopener noreferrer" aria-label="Marinair Cargo Services"
+          title="Visit Marinair Cargo Group"
+          style="display:inline-flex;align-items:center;padding:4px 0;margin-right:0;transition:opacity 0.2s ease;"><img
+            src="images/Marinair-Logo-1-1.svg" alt="Marinair Cargo Services"
+            style="height:48px;width:auto;display:block;" /></a>
+      </div>
+
+      <button type="button" id="mobile-toggle" class="mobile-toggle" aria-label="Open menu"
+        aria-expanded="false">☰</button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+      <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="about.html" class="mobile-nav-link">About Us</a>
+        <a href="#" class="mobile-nav-link">Our Services</a>
+        <div class="mobile-sub-links">
+          <a href="#" class="mobile-sub-link">Air Cargo Services</a>
+          <a href="#" class="mobile-sub-link">International Cargo Logistics</a>
+          <a href="#" class="mobile-sub-link">Freight Forwarding</a>
+          <a href="#" class="mobile-sub-link">Import &amp; Export Cargo Support</a>
+          <a href="#" class="mobile-sub-link">Cargo Documentation Assistance</a>
+          <a href="#" class="mobile-sub-link">Global Logistics Coordination</a>
+        </div>
+        <a href="#" class="mobile-nav-link">Global Network</a>
+        <a href="team.html" class="mobile-nav-link">Our Team</a>
+        <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO BANNER -->
+    <section class="hero">
+      <video class="hero-bg" autoplay muted loop playsinline poster="images/sr-cargo-logistics-air-cargo.jpg">
+        <source src="images/sr-cargo-logistics-hero-video.mp4" type="video/mp4" />
+      </video>
+    </section>
+
+    <!-- SECTION 2: COMPANY INTRODUCTION -->
+    <section class="section" style="background-color:#F5F7FA;padding:72px 0;">
+      <div style="width:100%;padding:0 40px;">
+        <div class="grid-2" style="gap:32px;align-items:stretch;">
+          <div style="display:flex;">
+            <img src="images/sr-cargo-logistics-sea-port.jpg" alt="International container shipping port operations"
+              style="width:100%;height:100%;min-height:460px;border-radius:10px;box-shadow:0 16px 36px rgba(34,27,122,0.12);object-fit:cover;" />
+          </div>
+
+          <div
+            style="background:#FFFFFF;border:1px solid var(--border);border-radius:10px;padding:44px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;justify-content:center;">
+            <div class="eyebrow">Established 1998</div>
+            <h2 style="font-size:clamp(1.85rem,3vw,2.45rem);margin-bottom:18px;">Connecting Businesses Across Borders
+            </h2>
+            <p style="color:var(--text-muted);margin-bottom:16px;font-size:1.03rem;text-align:justify;">
+              SR Caargo Logistics is a group of Marinair Cargo Services, established in 1998. We are committed to
+              providing professional cargo and logistics support, connecting customers and business partners across
+              international markets with dependable coordination and attentive service.
+            </p>
+            <p style="color:var(--text-muted);margin-bottom:16px;font-size:1.03rem;text-align:justify;">
+              With a strong presence across major Indian commercial and port cities—including Chennai, Mumbai, New
+              Delhi, Kolkata, Tuticorin, Bangalore, Tirupur, and Mundra—alongside international connections in Greece,
+              Hong Kong, and the Netherlands, we support businesses in managing their cross-border cargo requirements
+              smoothly.
+            </p>
+            <p style="color:var(--text-muted);margin-bottom:26px;font-size:1.03rem;text-align:justify;">
+              Our focus is on customer satisfaction, reliable coordination, and efficient cargo services—guided by our
+              enduring commitment: We Care For Your Cargo.
+            </p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px;">
+              <div style="background:var(--bg);padding:14px 16px;border-radius:6px;border-top:3px solid var(--navy);">
+                <div style="font-family:'Manrope',sans-serif;font-weight:700;font-size:0.92rem;color:var(--navy);">Since
+                  1998</div>
+                <div style="font-size:0.82rem;color:var(--text-muted);margin-top:3px;">Marinair Cargo Services</div>
+              </div>
+              <div style="background:var(--bg);padding:14px 16px;border-radius:6px;border-top:3px solid var(--orange);">
+                <div style="font-family:'Manrope',sans-serif;font-weight:700;font-size:0.92rem;color:var(--navy);">
+                  Global Reach</div>
+                <div style="font-size:0.82rem;color:var(--text-muted);margin-top:3px;">India &amp; international hubs
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;">
+              <a href="about.html" class="btn btn--secondary">Discover Our Company &rarr;</a>
+              <a href="https://marinair.gr/" target="_blank" rel="noopener noreferrer" class="btn"
+                style="padding:9px 20px;background:#FFFFFF;border:1.5px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(34,27,122,0.08);gap:10px;">
+                <img src="images/Marinair-Logo-1-1.svg" alt="Marinair Cargo Services"
+                  style="height:28px;width:auto;display:block;" /><span
+                  style="color:var(--orange);font-size:0.9rem;font-weight:700;">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: WORKING PROCESS -->
+    <section class="section section--navy"
+      style="position:relative;overflow:hidden;background:linear-gradient(135deg,#161152 0%,#221B7A 60%,#0E2B5C 100%);padding:72px 0;">
+      <img src="images/circle-map-grey.svg" alt="" aria-hidden="true"
+        style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.14;pointer-events:none;" />
+      <div style="width:100%;padding:0 40px;">
+        <div style="text-align:center;max-width:760px;margin:0 auto 48px;">
+          <div class="eyebrow" style="justify-content:center;">How We Work</div>
+          <h2 style="font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:14px;">Our Working Process</h2>
+          <p style="color:rgba(255,255,255,0.82);font-size:1.05rem;">A structured, customer-focused approach to
+            coordinating your cargo from initial enquiry to final delivery.</p>
+        </div>
+
+        <div class="grid-4" style="gap:24px;">
+          <div
+            style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-top:4px solid var(--orange);border-radius:10px;padding:30px;">
+            <div
+              style="font-family:'Manrope',sans-serif;font-size:1.8rem;font-weight:800;color:var(--orange);margin-bottom:12px;">
+              01</div>
+            <h3 style="font-size:1.15rem;margin-bottom:10px;color:#FFFFFF;">Enquiry &amp; Consultation</h3>
+            <p style="color:rgba(255,255,255,0.78);font-size:0.93rem;">Share your origin, destination, and cargo
+              requirements with our coordination team.</p>
+          </div>
+
+          <div
+            style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-top:4px solid var(--blue);border-radius:10px;padding:30px;">
+            <div
+              style="font-family:'Manrope',sans-serif;font-size:1.8rem;font-weight:800;color:var(--blue);margin-bottom:12px;">
+              02</div>
+            <h3 style="font-size:1.15rem;margin-bottom:10px;color:#FFFFFF;">Cargo &amp; Route Planning</h3>
+            <p style="color:rgba(255,255,255,0.78);font-size:0.93rem;">We coordinate suitable air, sea, or multimodal
+              forwarding options aligned with your schedule.</p>
+          </div>
+
+          <div
+            style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-top:4px solid var(--orange);border-radius:10px;padding:30px;">
+            <div
+              style="font-family:'Manrope',sans-serif;font-size:1.8rem;font-weight:800;color:var(--orange);margin-bottom:12px;">
+              03</div>
+            <h3 style="font-size:1.15rem;margin-bottom:10px;color:#FFFFFF;">Documentation Support</h3>
+            <p style="color:rgba(255,255,255,0.78);font-size:0.93rem;">Careful assistance with cargo paperwork and
+              timely document sharing across parties.</p>
+          </div>
+
+          <div
+            style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-top:4px solid var(--blue);border-radius:10px;padding:30px;">
+            <div
+              style="font-family:'Manrope',sans-serif;font-size:1.8rem;font-weight:800;color:var(--blue);margin-bottom:12px;">
+              04</div>
+            <h3 style="font-size:1.15rem;margin-bottom:10px;color:#FFFFFF;">Coordination &amp; Delivery</h3>
+            <p style="color:rgba(255,255,255,0.78);font-size:0.93rem;">Consistent status updates and reliable
+              follow-through until your cargo reaches its destination.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: OUR SERVICES OVERVIEW -->
+    <section class="section" style="background-color:#FFFFFF;">
+      <div style="width:100%;padding:0 40px;">
+        <div style="text-align:center;max-width:760px;margin:0 auto 48px;">
+          <div class="eyebrow" style="justify-content:center;">Our Services</div>
+          <h2 style="font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:14px;">Comprehensive Cargo &amp; Logistics
+            Solutions</h2>
+          <p style="color:var(--text-muted);font-size:1.05rem;">Explore our proposed range of cargo and logistics
+            support services.</p>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:24px;">
+          <article
+            style="display:grid;grid-template-columns:180px 1fr;background:var(--bg);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:box-shadow 0.25s ease,transform 0.25s ease;">
+            <img src="images/sr-cargo-logistics-air-cargo.jpg" alt="Air Cargo Services"
+              style="width:100%;height:100%;min-height:190px;object-fit:cover;" />
+            <div style="padding:24px;display:flex;flex-direction:column;justify-content:center;">
+              <span
+                style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:800;color:var(--orange);letter-spacing:0.1em;margin-bottom:6px;">01
+                &bull; AIR FREIGHT</span>
+              <h3 style="font-size:1.18rem;margin-bottom:8px;">Air Cargo Services</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;margin-bottom:14px;">Proposed air cargo coordination
+                and support for time-sensitive international air freight requirements.</p>
+              <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+          </article>
+
+          <article
+            style="display:grid;grid-template-columns:180px 1fr;background:var(--bg);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:box-shadow 0.25s ease,transform 0.25s ease;">
+            <img src="images/sr-cargo-logistics-sea-port.jpg" alt="International Cargo Logistics"
+              style="width:100%;height:100%;min-height:190px;object-fit:cover;" />
+            <div style="padding:24px;display:flex;flex-direction:column;justify-content:center;">
+              <span
+                style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:800;color:var(--orange);letter-spacing:0.1em;margin-bottom:6px;">02
+                &bull; GLOBAL LOGISTICS</span>
+              <h3 style="font-size:1.18rem;margin-bottom:8px;">International Cargo Logistics</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;margin-bottom:14px;">Proposed international cargo
+                coordination and logistics support for businesses operating across borders.</p>
+              <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+          </article>
+
+          <article
+            style="display:grid;grid-template-columns:180px 1fr;background:var(--bg);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:box-shadow 0.25s ease,transform 0.25s ease;">
+            <img src="images/sr-cargo-logistics-warehouse.jpg" alt="Freight Forwarding"
+              style="width:100%;height:100%;min-height:190px;object-fit:cover;" />
+            <div style="padding:24px;display:flex;flex-direction:column;justify-content:center;">
+              <span
+                style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:800;color:var(--orange);letter-spacing:0.1em;margin-bottom:6px;">03
+                &bull; FORWARDING</span>
+              <h3 style="font-size:1.18rem;margin-bottom:8px;">Freight Forwarding</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;margin-bottom:14px;">Proposed freight forwarding
+                support for coordinating commercial cargo transportation requirements.</p>
+              <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+          </article>
+
+          <article
+            style="display:grid;grid-template-columns:180px 1fr;background:var(--bg);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:box-shadow 0.25s ease,transform 0.25s ease;">
+            <img src="images/sr-cargo-logistics-sea-port.jpg" alt="Import & Export Cargo Support"
+              style="width:100%;height:100%;min-height:190px;object-fit:cover;" />
+            <div style="padding:24px;display:flex;flex-direction:column;justify-content:center;">
+              <span
+                style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:800;color:var(--orange);letter-spacing:0.1em;margin-bottom:6px;">04
+                &bull; TRADE SUPPORT</span>
+              <h3 style="font-size:1.18rem;margin-bottom:8px;">Import &amp; Export Cargo Support</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;margin-bottom:14px;">Proposed import and export cargo
+                coordination assistance for businesses engaged in international trade.</p>
+              <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+          </article>
+
+          <article
+            style="display:grid;grid-template-columns:180px 1fr;background:var(--bg);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:box-shadow 0.25s ease,transform 0.25s ease;">
+            <img src="images/sr-cargo-logistics-coordination.jpg" alt="Cargo Documentation Assistance"
+              style="width:100%;height:100%;min-height:190px;object-fit:cover;" />
+            <div style="padding:24px;display:flex;flex-direction:column;justify-content:center;">
+              <span
+                style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:800;color:var(--orange);letter-spacing:0.1em;margin-bottom:6px;">05
+                &bull; DOCUMENTATION</span>
+              <h3 style="font-size:1.18rem;margin-bottom:8px;">Cargo Documentation Assistance</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;margin-bottom:14px;">Proposed assistance with
+                cargo-related documentation and coordination for international shipments.</p>
+              <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+          </article>
+
+          <article
+            style="display:grid;grid-template-columns:180px 1fr;background:var(--bg);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:box-shadow 0.25s ease,transform 0.25s ease;">
+            <img src="images/sr-cargo-logistics-global-coordination.jpg" alt="Global Logistics Coordination"
+              style="width:100%;height:100%;min-height:190px;object-fit:cover;" />
+            <div style="padding:24px;display:flex;flex-direction:column;justify-content:center;">
+              <span
+                style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:800;color:var(--orange);letter-spacing:0.1em;margin-bottom:6px;">06
+                &bull; COORDINATION</span>
+              <h3 style="font-size:1.18rem;margin-bottom:8px;">Global Logistics Coordination</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;margin-bottom:14px;">Proposed coordination between
+                customers, business partners, and international logistics locations.</p>
+              <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+          </article>
+
+          <article
+            style="display:grid;grid-template-columns:180px 1fr;background:var(--bg);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:box-shadow 0.25s ease,transform 0.25s ease;">
+            <img src="images/sr-cargo-logistics-live-animals.jpg" alt="Live Animal and Pet Cargo"
+              style="width:100%;height:100%;min-height:190px;object-fit:cover;" />
+            <div style="padding:24px;display:flex;flex-direction:column;justify-content:center;">
+              <span
+                style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:800;color:var(--orange);letter-spacing:0.1em;margin-bottom:6px;">07
+                &bull; LIVE ANIMALS</span>
+              <h3 style="font-size:1.18rem;margin-bottom:8px;">Live Animal &amp; Pet Cargo</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;margin-bottom:14px;">Dedicated coordination and care
+                for international live animal and pet cargo transportation requirements.</p>
+              <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: GLOBAL NETWORK -->
+    <section class="section" style="background-color:#FFFFFF;padding:72px 0;">
+      <div style="width:100%;padding:0 40px;">
+        <div style="text-align:center;max-width:760px;margin:0 auto 48px;">
+          <div class="eyebrow" style="justify-content:center;">Global Presence</div>
+          <h2 style="font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:14px;">Connecting Businesses Across Global Markets
+          </h2>
+          <p style="color:var(--text-muted);font-size:1.05rem;">With locations in India and international markets, SR
+            Caargo Logistics connects customers and business partners across multiple destinations.</p>
+        </div>
+
+        <div
+          style="position:relative;max-width:980px;margin:0 auto 32px;background:#FFFFFF;border:1px solid var(--border);border-radius:12px;overflow:hidden;box-shadow:0 12px 32px rgba(34,27,122,0.1);">
+          <img src="images/global.png" alt="SR Caargo Logistics Global Network Map"
+            style="width:100%;height:auto;display:block;" />
+          <svg viewBox="0 0 1000 380" preserveAspectRatio="none"
+            style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;" aria-hidden="true">
+            <path id="flight-route-1" d="M 535 280 Q 360 155 170 165 Q 115 80 20 68" fill="none" stroke="none" />
+            <path id="flight-route-2" d="M 580 295 Q 730 220 885 160" fill="none" stroke="none" />
+            <g opacity="0">
+              <g transform="rotate(90) scale(1.05) translate(-12,-12)">
+                <path
+                  d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"
+                  fill="#E31E24" stroke="#FFFFFF" stroke-width="1" />
+              </g>
+              <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="spline"
+                keySplines="0.42 0 0.58 1" keyTimes="0;1">
+                <mpath href="#flight-route-1" />
+              </animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="7s"
+                repeatCount="indefinite" />
+            </g>
+            <g opacity="0">
+              <g transform="rotate(90) scale(1.05) translate(-12,-12)">
+                <path
+                  d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"
+                  fill="#221B7A" stroke="#FFFFFF" stroke-width="1" />
+              </g>
+              <animateMotion dur="5s" repeatCount="indefinite" rotate="auto" calcMode="spline"
+                keySplines="0.42 0 0.58 1" keyTimes="0;1">
+                <mpath href="#flight-route-2" />
+              </animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="5s"
+                repeatCount="indefinite" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="grid-2" style="gap:28px;align-items:stretch;">
+          <div
+            style="background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--navy);border-radius:10px;padding:28px;">
+            <h3 style="color:var(--navy);font-size:1.2rem;margin-bottom:14px;">India Locations</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;">
+              <span
+                style="padding:6px 14px;background:#FFFFFF;border:1px solid var(--border);border-radius:20px;font-size:0.86rem;font-weight:600;color:var(--navy);">Mumbai</span>
+              <span
+                style="padding:6px 14px;background:#FFFFFF;border:1px solid var(--border);border-radius:20px;font-size:0.86rem;font-weight:600;color:var(--navy);">Chennai</span>
+              <span
+                style="padding:6px 14px;background:#FFFFFF;border:1px solid var(--border);border-radius:20px;font-size:0.86rem;font-weight:600;color:var(--navy);">New
+                Delhi</span>
+              <span
+                style="padding:6px 14px;background:#FFFFFF;border:1px solid var(--border);border-radius:20px;font-size:0.86rem;font-weight:600;color:var(--navy);">Kolkata</span>
+              <span
+                style="padding:6px 14px;background:#FFFFFF;border:1px solid var(--border);border-radius:20px;font-size:0.86rem;font-weight:600;color:var(--navy);">Tuticorin</span>
+              <span
+                style="padding:6px 14px;background:#FFFFFF;border:1px solid var(--border);border-radius:20px;font-size:0.86rem;font-weight:600;color:var(--navy);">Bangalore</span>
+              <span
+                style="padding:6px 14px;background:#FFFFFF;border:1px solid var(--border);border-radius:20px;font-size:0.86rem;font-weight:600;color:var(--navy);">Tirupur</span>
+              <span
+                style="padding:6px 14px;background:#FFFFFF;border:1px solid var(--border);border-radius:20px;font-size:0.86rem;font-weight:600;color:var(--navy);">Mundra</span>
+            </div>
+          </div>
+
+          <div
+            style="background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange);border-radius:10px;padding:28px;">
+            <h3 style="color:var(--navy);font-size:1.2rem;margin-bottom:14px;">International Markets</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+              <span
+                style="padding:6px 16px;background:var(--navy);border-radius:20px;font-size:0.88rem;font-weight:600;color:#fff;">Greece</span>
+              <span
+                style="padding:6px 16px;background:var(--navy);border-radius:20px;font-size:0.88rem;font-weight:600;color:#fff;">Hong
+                Kong</span>
+              <span
+                style="padding:6px 16px;background:var(--navy);border-radius:20px;font-size:0.88rem;font-weight:600;color:#fff;">Netherlands</span>
+            </div>
+            <p style="color:var(--text-muted);font-size:0.92rem;">Connecting customers and business partners across key
+              European and Asian trade hubs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CALL TO ACTION -->
+    <section class="section"
+      style="position:relative;overflow:hidden;background:linear-gradient(135deg,#161152 0%,#221B7A 65%,#0095D9 100%);color:#fff;padding:80px 0;">
+      <img src="images/sr-cargo-logistics-air-cargo.jpg" alt="" aria-hidden="true"
+        style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.14;pointer-events:none;" />
+      <div style="position:relative;z-index:2;width:100%;padding:0 40px;">
+        <div
+          style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.16);border-radius:12px;padding:44px 48px;backdrop-filter:blur(8px);">
+          <div style="max-width:640px;">
+            <div class="eyebrow" style="margin-bottom:10px;">We Care For Your Cargo</div>
+            <h2 style="color:#fff;font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:12px;">Your Cargo Matters. Let&apos;s
+              Move It Forward.</h2>
+            <p style="color:rgba(255,255,255,0.88);font-size:1.05rem;">Looking for professional cargo and logistics
+              support? Get in touch with our team to discuss your requirements.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;">
+            <a href="contact.html" class="btn btn--primary">Contact Our Team &rarr;</a>
+            <a href="tel:+919840278462" class="btn btn--outline-white">+91 98402 78462</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 8: FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/SR-LOGO.png" alt="SR Caargo Logistics"
+            style="height:86px;width:auto;object-fit:contain;margin-bottom:14px;" />
+          <div
+            style="font-family:'Manrope',sans-serif;font-size:0.95rem;font-weight:700;color:var(--orange);margin-bottom:12px;">
+            We Care For Your Cargo.</div>
+          <span
+            style="display:inline-block;font-size:0.76rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--navy);border-radius:3px;color:var(--navy);">Since
+            1998</span>
+          <p style="color:var(--text-muted);font-size:0.9rem;margin-top:14px;text-align:justify;">Connecting businesses
+            across India and international markets with reliable cargo, freight forwarding, and logistics coordination.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Global Network</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Our Services</h4>
+
+          <ul class="footer-links">
+            <li><a href="air-cargo.html">Air Freight</a></li>
+            <li><a href="sea-freight.html">Sea Freight</a></li>
+            <li><a href="road-freight.html">Road Freight</a></li>
+            <li><a href="live-animal-pet-cargo.html">Live Animal &amp; Pet Cargo</a></li>
+            <li><a href="flower-mango-export.html">Flower &amp; Mango Export</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact Information</h4>
+          <div class="footer-contact" style="display:flex;flex-direction:column;gap:10px;">
+            <div
+              style="display:flex;align-items:flex-start;gap:12px;padding:10px 12px;background:#F8FAFC;border:1px solid rgba(34,27,122,0.08);border-radius:10px;">
+              <span
+                style="width:30px;height:30px;border-radius:8px;background:rgba(227,30,36,0.1);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;"><svg
+                  width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg></span>
+              <span style="font-size:0.88rem;line-height:1.5;"><strong style="color:var(--navy);">SR CAARGO
+                  LOGISTICS</strong><br />501, M.K.N. Road, D.No.10,<br />Alonkar Anugraha Building,<br />Alandur,
+                Chennai – 600016, India.</span>
+            </div>
+            <div
+              style="display:flex;align-items:center;gap:12px;padding:10px 12px;background:#F8FAFC;border:1px solid rgba(34,27,122,0.08);border-radius:10px;">
+              <span
+                style="width:30px;height:30px;border-radius:8px;background:rgba(227,30,36,0.1);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;"><svg
+                  width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg></span>
+              <a href="tel:+919840278462" style="color:var(--navy);font-weight:700;font-size:0.9rem;">+91 98402
+                78462</a>
+            </div>
+            <div
+              style="display:flex;align-items:flex-start;gap:12px;padding:10px 12px;background:#F8FAFC;border:1px solid rgba(34,27,122,0.08);border-radius:10px;">
+              <span
+                style="width:30px;height:30px;border-radius:8px;background:rgba(227,30,36,0.1);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;"><svg
+                  width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg></span>
+              <span style="display:flex;flex-direction:column;gap:4px;font-size:0.88rem;"><a
+                  href="mailto:srcaargo@gmail.com" style="color:var(--blue);font-weight:600;">srcaargo@gmail.com</a><a
+                  href="mailto:sridhar@srcaargo.com"
+                  style="color:var(--blue);font-weight:600;">sridhar@srcaargo.com</a><a href="mailto:sales@srcaargo.com"
+                  style="color:var(--blue);font-weight:600;">sales@srcaargo.com</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SR CAARGO LOGISTICS. All rights reserved.</span>
+        <span>A Group of Marinair Cargo Services | Since 1998</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+    <a href="https://wa.me/919894344446?text=Hello%20SR%20Cargo%20Logistics%2C%20I%20would%20like%20to%20enquire%20about%20cargo%20and%20logistics%20services."
+      target="_blank" rel="noopener noreferrer" class="whatsapp-btn" aria-label="WhatsApp Enquiry"
+      title="Chat on WhatsApp">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path
+          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+  <div aria-hidden="true"
+    style="position:fixed;inset:0;pointer-events:none;z-index:999;display:flex;align-items:center;justify-content:center;">
+    <img src="images/sr-watermark.png" alt=""
+      style="width:min(460px,68vw);height:auto;opacity:0.08;filter:contrast(1.15);user-select:none;" />
+  </div>
+</body>
+
+</html>
