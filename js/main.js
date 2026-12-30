@@ -551,7 +551,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const savedLang = localStorage.getItem('sr_cargo_lang') || 'en';
     if (savedLang !== 'en') applyLanguage(savedLang);
 
-  // Scroll-Triggered Zoom-In for Why SR Cargo Orbital Items, Why Cards & Lifecycle Nodes
+  // Scroll-Triggered Zoom-In for Why SR Caargo Orbital Items, Why Cards & Lifecycle Nodes
   const orbitalItems = document.querySelectorAll('.why-orbital-item, .why-card, .lifecycle-node, .lifecycle-center');
   if (orbitalItems.length > 0 && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
@@ -724,3 +724,87 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 
+
+document.querySelectorAll('.mobile-nav .mobile-link[href="#"]').forEach((link) => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    const sub = link.nextElementSibling;
+    if (sub && sub.classList.contains('mobile-sub')) {
+      sub.classList.toggle('is-open');
+    }
+  });
+});
+document.querySelectorAll('.mobile-nav-list .mobile-nav-link[href="#"]').forEach((link) => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    const sub = link.nextElementSibling;
+    if (sub && sub.classList.contains('mobile-sub-links')) {
+      sub.classList.toggle('is-open');
+    }
+  });
+});
+const mobileNavIcons = {
+  'home': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:10px;flex-shrink:0;"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
+  'about us': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:10px;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>',
+  'our services': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:10px;flex-shrink:0;"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>',
+  'global network': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:10px;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>',
+  'our team': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:10px;flex-shrink:0;"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+  'contact us': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:10px;flex-shrink:0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>'
+};
+document.querySelectorAll('.mobile-nav-list .mobile-nav-link').forEach((link) => {
+  const label = link.textContent.replace('+', '').trim().toLowerCase();
+  if (mobileNavIcons[label] && !link.querySelector('svg')) {
+    const span = document.createElement('span');
+    span.style.cssText = 'display:inline-flex;align-items:center;';
+    span.innerHTML = mobileNavIcons[label];
+    const textNode = link.firstChild;
+    if (textNode && textNode.nodeType === 3) {
+      span.appendChild(textNode);
+      link.insertBefore(span, link.firstChild);
+    }
+  }
+});
+document.querySelectorAll('.mobile-sub-links .mobile-sub-link').forEach((item) => {
+  const key = item.textContent.trim().toLowerCase();
+  if (typeof submenuIcons !== 'undefined' && submenuIcons[key] && !item.querySelector('svg')) {
+    item.style.display = 'flex';
+    item.style.alignItems = 'center';
+    item.style.gap = '10px';
+    item.insertAdjacentHTML('afterbegin', '<span style="color:var(--orange);display:inline-flex;flex-shrink:0;">' + submenuIcons[key] + '</span>');
+  }
+});
+const mobileSubIcons = {
+  'air freight': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>',
+  'sea freight': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M12 10v4"/><path d="M12 2v3"/></svg>',
+  'road freight': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17h4V5H2v12h3"/><path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>',
+  'live animal & pet cargo': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>',
+  'flower & mango export': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7.5a4.5 4.5 0 1 1 4.5 4.5M12 7.5A4.5 4.5 0 1 0 7.5 12M12 7.5V9m-4.5 3a4.5 4.5 0 1 0 4.5 4.5M7.5 12H9m7.5 0a4.5 4.5 0 1 1-4.5 4.5m4.5-4.5H15m-3 4.5V15"/><circle cx="12" cy="12" r="2"/></svg>',
+  'greece': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
+  'netherlands': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
+  'india': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
+  'hong kong': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
+  'china': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>'
+};
+document.querySelectorAll('.mobile-sub-links .mobile-sub-link').forEach((item) => {
+  const key = item.textContent.trim().toLowerCase();
+  if (mobileSubIcons[key] && !item.querySelector('svg')) {
+    item.style.display = 'flex';
+    item.style.alignItems = 'center';
+    item.style.gap = '10px';
+    item.insertAdjacentHTML('afterbegin', '<span style="color:var(--orange);display:inline-flex;flex-shrink:0;">' + mobileSubIcons[key] + '</span>');
+  }
+});
+const mobileDrawerHeader = document.querySelector('.mobile-nav-drawer > div:first-child');
+const topBarLeft = document.querySelector('.top-bar-left');
+const topBarRight = document.querySelector('.top-bar-right');
+if (mobileDrawerHeader && (topBarLeft || topBarRight) && !mobileDrawerHeader.querySelector('.mobile-nav-extras')) {
+  const logoImg = mobileDrawerHeader.querySelector('img');
+  if (logoImg) logoImg.style.display = 'none';
+  const extras = document.createElement('div');
+  extras.className = 'mobile-nav-extras';
+  extras.style.cssText = 'display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:8px 10px;background:#1E1B4B;border-radius:10px;color:#fff;font-size:0.74rem;flex:1;margin-right:10px;';
+  const topHtml = topBarRight ? '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">' + topBarRight.innerHTML + '</div>' : '';
+  const leftHtml = topBarLeft ? '<div style="display:flex;flex-direction:column;gap:3px;color:rgba(255,255,255,0.9);">' + topBarLeft.innerHTML + '</div>' : '';
+  extras.innerHTML = topHtml + leftHtml;
+  mobileDrawerHeader.insertBefore(extras, mobileDrawerHeader.firstChild);
+}

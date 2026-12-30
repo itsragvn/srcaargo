@@ -1130,9 +1130,54 @@ button {
 .top-bar-inner, .top-bar-right, .top-bar-certs { display: flex !important; align-items: center !important; }
 
 @media (max-width: 768px) {
+  .top-bar { display: none !important; }
   .top-bar-inner { flex-direction: column !important; gap: 8px !important; text-align: center; }
   .top-bar-left { justify-content: center; flex-wrap: wrap; gap: 8px; }
-  .top-bar-right { justify-content: center; flex-wrap: wrap; }
+  .top-bar-right { display: none !important; }
   .brand-logo-img { height: 56px !important; }
   .header-cta { display: none !important; }
 }
+.mobile-sub { display: none !important; }
+.mobile-sub.is-open { display: flex !important; flex-direction: column; }
+
+.mobile-sub-links { display: none !important; }
+.mobile-sub-links.is-open { display: flex !important; flex-direction: column; }
+.mobile-nav-list .mobile-nav-link { padding: 10px 6px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; }
+.mobile-sub-links.is-open { background: #F8FAFC; border-left: 3px solid var(--orange); border-radius: 0 8px 8px 0; padding: 6px 10px; margin: 4px 0 8px; gap: 4px; }
+.mobile-sub-links .mobile-sub-link { padding: 8px 10px; border-radius: 6px; font-weight: 600; color: var(--navy); font-size: 0.92rem; }
+.mobile-nav-drawer .brand-logo { display: none !important; }
+
+.mobile-nav-drawer img[src*='SR-LOGO'] { display: none !important; }
+.mobile-nav-drawer::-webkit-scrollbar, .mobile-nav-list::-webkit-scrollbar { width: 8px; }
+.mobile-nav-drawer::-webkit-scrollbar-track, .mobile-nav-list::-webkit-scrollbar-track { background: #F1F5F9; border-radius: 8px; }
+.mobile-nav-drawer::-webkit-scrollbar-thumb, .mobile-nav-list::-webkit-scrollbar-thumb { background: #94A3B8; border-radius: 8px; }@media (max-width: 600px) {
+  html, body { overflow-x: hidden; }
+  .service-card { grid-template-columns: 1fr !important; flex-direction: column !important; }
+  .service-card-media, .service-card > img, .service-card > div:first-child { width: 100% !important; max-width: 100% !important; height: 200px !important; }
+  .service-card-body { padding: 18px !important; }
+}@media (max-width: 600px) {
+  article[style*="grid-template-columns"], div[style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
+  article[style*="grid-template-columns"] > img { width: 100% !important; height: 200px !important; }
+  article h3 { font-size: 1.15rem !important; }
+  article p { font-size: 0.9rem !important; }
+}@media (max-width: 991px) {
+  .grid-2, .grid-3, .footer-grid { grid-template-columns: 1fr !important; gap: 24px !important; }
+  .header-cta { display: none !important; }
+}
+@media (max-width: 480px) {
+  .container { padding: 0 16px !important; }
+  .section { padding: 40px 0 !important; }
+  h1 { font-size: clamp(1.55rem, 6vw, 2.1rem) !important; }
+  h2 { font-size: clamp(1.3rem, 5vw, 1.75rem) !important; }
+  .brand-logo-img { height: 48px !important; }
+}
+@media (max-width: 360px) {
+  .container { padding: 0 12px !important; }
+  .brand-logo-img { height: 42px !important; }
+  .btn { padding: 10px 16px !important; font-size: 0.86rem !important; }
+}@media (max-width: 1024px) {
+  .desktop-nav, .main-nav, .header-cta { display: none !important; }
+  .mobile-menu-btn, .hamburger-btn { display: inline-flex !important; }
+  .container { padding: 0 24px !important; }
+}
+.nav-link { white-space: nowrap; }
